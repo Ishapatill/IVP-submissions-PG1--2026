@@ -1,11 +1,16 @@
-# PG-01 Image Processing Lab
+# PG-01 | Image Processing Lab
+
 ## Student Submission Directory – 2026
 
-| Sl. No. | Student Name | USN        | GitHub Repository                                 |
+This repository contains links to individual student repositories for Image Processing Lab assignments.
 
-| 1 |1    | Isha Patil  |01fe26mve001 |https://github.com/Ishapatill/Image-Processing-Lab |
-| 2 |2    |   https://github.com/siddeshwarpatil702/Image-negative-transform  | |
-| 3 |3 | | |https://github.com/Puneet045/01FE26MVE013--IVP-Assignments
+### Student Submissions
+
+| Sl. No. | Student Name | USN | Repository Link |
+|:---:|---|---|---|
+| 1 | Isha Patil | 01fe26mve001 | [View Repository](https://github.com/Ishapatil/Image-Processing-Lab) |
+| 2 | | | [View Repository](https://github.com/siddeshwarpatil702/Image-negative-transform) |
+| 3 | | | [View Repository](https://github.com/Puneet045/01FE26MVE013--IVP-Assignments) |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
@@ -16,6 +21,11 @@
 | 11 | | | |
 | 12 | | | |
 | 13 | | | |
+| 14 | | | |
+| 15 | | | |
 
-Students must share their individual repository links with the class coordinator.
 
+
+**Course:** Image Processing Lab  
+**Batch:** PG-01  
+**Academic Year:** 2026

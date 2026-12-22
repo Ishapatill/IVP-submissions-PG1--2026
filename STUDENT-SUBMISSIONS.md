@@ -9,8 +9,8 @@ This repository contains links to individual student repositories for Image Proc
 | Sl. No. | Student Name | USN | Repository Link |
 |:---:|---|---|---|
 | 1 | Isha Patil | 01fe26mve001 | [View Repository](https://github.com/Ishapatil/Image-Processing-Lab) |
-| 2 | Siddeshwar Patil| 01fe26mv3004| [View Repository](https://github.com/siddeshwarpatil702/IVP-Assignments) |
-| 3 | | | [View Repository](https://github.com/Puneet045/01FE26MVE013--IVP-Assignments) |
+| 2 | Siddeshwar Patil| 01fe26mve004| [View Repository](https://github.com/siddeshwarpatil702/IVP-Assignments) |
+| 3 | Puneet Lalasangi | 01fe26mve013| [View Repository](https://github.com/Puneet045/01FE26MVE013--IVP-Assignments) |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
